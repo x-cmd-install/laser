@@ -2,8 +2,8 @@
   srcname: laser
   binname: laser
   visiblename: laser
-  version: 0.5.0
-  origversion: 0.5.0-1
+  version: 0.5.1
+  origversion: 0.5.1-1
   status: newest
   summary: A simple CD ripper for the GNOME desktop.
   maintainers:
@@ -30,7 +30,7 @@
   visiblename: laser
   version: 0.5.0
   origversion: 0.5.0-1
-  status: newest
+  status: outdated
   maintainers:
     - spaciouscoder78@disroot.org
   categories:
@@ -43,7 +43,7 @@
   visiblename: laser
   version: 0.5.0
   origversion: 0.5.0-1
-  status: newest
+  status: outdated
   maintainers:
     - spaciouscoder78@disroot.org
   categories:
@@ -56,7 +56,7 @@
   visiblename: laser
   version: 0.5.0
   origversion: 0.5.0-1
-  status: newest
+  status: outdated
   maintainers:
     - spaciouscoder78@disroot.org
   categories:
@@ -69,7 +69,7 @@
   visiblename: laser
   version: 0.5.0
   origversion: 0.5.0-1
-  status: newest
+  status: outdated
   maintainers:
     - spaciouscoder78@disroot.org
   categories:
@@ -82,8 +82,21 @@
   visiblename: laser
   version: 0.5.0
   origversion: 0.5.0-1
-  status: newest
+  status: outdated
   maintainers:
     - spaciouscoder78@disroot.org
   categories:
     - gnome
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: laser
+  binnames:
+    - laser
+  visiblename: laser
+  version: 0.5.0
+  origversion: 0.5.0-1
+  status: outdated
+  maintainers:
+    - spaciouscoder78@disroot.org
+  categories:
+    - universe/gnome
